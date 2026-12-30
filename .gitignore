@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+build/
+install/
+log/
+node_modules/
+*.bag
+*.mcap
