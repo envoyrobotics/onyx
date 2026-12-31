@@ -1,26 +1,22 @@
 <p align="center"><img src="assets/banner.svg" alt="Envoy: open robots, built in Bengaluru. A drawing of our mobile base, turning slowly." width="100%"></p>
 
-# Envoy Robotics
+# ONYX
 
-We build robots, robotics labs and coursework for people who learn by building. This repository is where we share our own work, so you can simulate it, change it and learn from it.
+ONYX is our modular robot. It starts with a mobile base that drives itself, and different tops can go on it. We're opening it up one part at a time, so you can simulate it, change it and learn from it.
 
 **[Website](https://envoyai.tech)** · **[LinkedIn](https://www.linkedin.com/company/envoyrobotics/)** · **[Instagram](https://www.instagram.com/envoyrobotics/)** · **[contact@envoyai.tech](mailto:contact@envoyai.tech)**
 
 ## What's here
 
-| Folder | What it is | Status |
-|---|---|---|
-| [`docs/cad-to-simulation/`](docs/cad-to-simulation/) | Guide: rig a robot in Onshape and drive it in NVIDIA Isaac Sim | **Ready** |
-| [`simulation/`](simulation/) | Our mobile base as an OpenUSD robot for Isaac Sim | Early preview |
-| [`fleet-manager/`](fleet-manager/) | Web app for sending robots on trips and watching what they do | In preparation |
+| Folder | What it is |
+|---|---|
+| [`base/`](base/) | The mobile base, ready to open in NVIDIA Isaac Sim |
 
-**New here?** Start with [From CAD to simulation](docs/cad-to-simulation/README.md), or [download the PDF](docs/cad-to-simulation/CAD-to-simulation-guide.pdf).
+The top body and head aren't included yet. Watch this repository (**Watch → Custom → Releases**) to hear when parts are added.
 
-Watch this repository (**Watch → Custom → Releases**) to hear when files are added.
+## The base
 
-## The mobile base
-
-An indoor robot base that drives itself. It carries different tops: ONYX, our lab assistant, is the first.
+An indoor robot base that drives itself. These are the specifications of the real robot.
 
 | | |
 |---|---|
@@ -35,6 +31,13 @@ An indoor robot base that drives itself. It carries different tops: ONYX, our la
 | **Sensors** | Two 2D LiDARs merged into a 360° view, a depth camera and an IMU |
 | **Computer** | NVIDIA Jetson Orin Nano, 8 GB |
 | **Software** | ROS 2, Nav2 and SLAM Toolbox. Runs without the cloud |
+
+## More from Envoy
+
+| Repository | What it is |
+|---|---|
+| [cad-to-simulation](https://github.com/envoyrobotics/cad-to-simulation) | Guide: rig a robot in Onshape and drive it in NVIDIA Isaac Sim |
+| [fleet-manager](https://github.com/envoyrobotics/fleet-manager) | Web app for running mobile robots. In preparation |
 
 ## Safety
 
