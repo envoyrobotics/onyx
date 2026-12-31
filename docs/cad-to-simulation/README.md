@@ -142,7 +142,7 @@ meshes/         the shapes, as glTF files
 robot.json      data from Onshape
 ```
 
-**Before you share it:** hidden parts are exported too, so delete anything private. Leave out `robot.json` as well. In our export it held the IDs of our Onshape document, and `robot.usda` doesn't need it.
+**Before you share it:** hidden parts are exported too, so delete anything private. Leave out `robot.json` as well, because `robot.usda` doesn't need it. In our export it held the IDs of our Onshape document. Each mesh file also had a `documentId`, which we blanked.
 
 ### What our first export taught us
 
@@ -154,7 +154,7 @@ The joints came out right: two drive wheels and four castors, 10 moving joints i
 | Both drive wheels had zero damping and zero force | The motors couldn't turn the wheels | Fill in the Joints table |
 | 11 fixed joints were each marked as an articulation root | One robot should have one root | Keep one in Isaac Sim |
 
-None of this shows in the CAD picture, so check the numbers every time.
+None of this shows in the CAD picture, so check the numbers every time. You can open [this export](../../simulation/README.md) and see for yourself.
 
 ## 7. Make it drive in Isaac Sim
 

@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Envoy: open robots from Bengaluru, with a photo of our autonomous mobile base" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Envoy: open robots, built in Bengaluru. A drawing of our mobile base, turning slowly." width="100%"></p>
 
 # Envoy Robotics
 
@@ -11,7 +11,7 @@ We build robots, robotics labs and coursework for people who learn by building. 
 | Folder | What it is | Status |
 |---|---|---|
 | [`docs/cad-to-simulation/`](docs/cad-to-simulation/) | Guide: rig a robot in Onshape and drive it in NVIDIA Isaac Sim | **Ready** |
-| [`simulation/`](simulation/) | Our mobile base as an OpenUSD robot for Isaac Sim | In preparation |
+| [`simulation/`](simulation/) | Our mobile base as an OpenUSD robot for Isaac Sim | Early preview |
 | [`fleet-manager/`](fleet-manager/) | Web app for sending robots on trips and watching what they do | In preparation |
 
 **New here?** Start with [From CAD to simulation](docs/cad-to-simulation/README.md), or [download the PDF](docs/cad-to-simulation/CAD-to-simulation-guide.pdf).

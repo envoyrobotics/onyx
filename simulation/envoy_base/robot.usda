@@ -1,0 +1,1636 @@
+#usda 1.0
+(
+    defaultPrim = "robot"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "robot" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+    displayName = "Sim"
+)
+{
+    string isaac:description
+    string isaac:namespace
+    prepend rel isaac:physics:robotJoints = [</robot/joints/_MBv20L4wXGNnMB5Uv>, </robot/joints/_Mn_TpKIA7x3Sp811i>, </robot/joints/_MoYcEKqnv8aG2HY3n>, </robot/joints/_M9dmdrVCZd_NpXiyl>, </robot/joints/_MbgoczxFr9iKJ_772>, </robot/joints/_MFny8HhpPBgIwsj4A>, </robot/joints/_MllfDEquC3FVqKUDW>, </robot/joints/_MPryVj7e1qUhhFWP6>, </robot/joints/_MqgZehx94fS8fXg8f>, </robot/joints/_M256v7rSJ_UZ1V4D0>, </robot/joints/_M5BDyfzq4Lnn0aw0l>, </robot/joints/_MP_8MwwycPxhwe1Pg>, </robot/joints/_MQZrxjbueY_4b6TKw>, </robot/joints/_MYLzLknJ63nNg2CHV>, </robot/joints/_MYbn_uZn3S3Uhtf_4>, </robot/joints/_MTYxjp49EGHotQZNS>, </robot/joints/_Ms9NfMq3g1BD8Z9dZ>, </robot/joints/_MpkWpfjk9R58vaPbV>, </robot/joints/_MNjZG2Bhyu7eW_bzB>, </robot/joints/_MUPjAtrARVU_Av0Vv>, </robot/joints/_MNv9gTwdJZ5yDAZEe>]
+    prepend rel isaac:physics:robotLinks = [</robot/links/_M_u9GJFKV2SEGdzdG>, </robot/links/_M_4D1qXBykWbNNuy7>, </robot/links/_M_yr1bvFtg_pjYpnS>, </robot/links/_M1tNt2iqsBsWFMLEd>, </robot/links/_M2O2usIQ9FVxNUXs_>, </robot/links/_M2tbERGPGDNV9oFon>, </robot/links/_M5u4AH6Ks4FuDpbal>, </robot/links/_M7PZa84nGDjDCng2G>, </robot/links/_MAhUE5nz_hWvp6Ujq>, </robot/links/_MHD4Udm9qYK0yKHtN>, </robot/links/_MNPXy2GTI5vV7kcCV>, </robot/links/_MReLyBTxjxGIebRTQ>, </robot/links/_MTSbURTHWUZITeh2z>, </robot/links/_MYs0DxppazXeeCC0_>, </robot/links/_MgjvdqmpFICACmFUn>, </robot/links/_MhyyJrRYGshEaPuij>, </robot/links/_MlF96QrTokwzf6Pub>, </robot/links/_MmOp3Y5kc7yIF0yn4>, </robot/links/_MmWGDKGS_dp3Ip8JM>, </robot/links/_MqIwHQ2PfeveNE_pw>, </robot/links/_MvLd_UWB0dTp_NpvX>, </robot/links/_MypA6s15LWs5zm5gW>]
+    bool physxArticulation:enabledSelfCollisions = 0
+    quatd xformOp:orient = (1, 0, 0, 0)
+    double3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def Scope "joints"
+    {
+        def PhysicsFixedJoint "_MBv20L4wXGNnMB5Uv" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 1"
+        )
+        {
+            rel physics:body0 = </robot/links/_MmWGDKGS_dp3Ip8JM>
+            point3f physics:localPos0 = (0.11, 0, 0.08)
+            quatf physics:localRot0 = (0.5, 0.5, 0.5, 0.5)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (-7.803149e-17, 1.7678677e-16, 0.003)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_Mn_TpKIA7x3Sp811i" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 2"
+        )
+        {
+            rel physics:body0 = </robot/links/_MqIwHQ2PfeveNE_pw>
+            point3f physics:localPos0 = (-0.039, 0.076245315, 0.07402815)
+            quatf physics:localRot0 = (-0.5, 0.5, 0.5, -0.5)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (-0.023204898, 0.19698243, 0.066)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MoYcEKqnv8aG2HY3n" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 3"
+        )
+        {
+            rel physics:body0 = </robot/links/_MmOp3Y5kc7yIF0yn4>
+            point3f physics:localPos0 = (0.039, 0.076245315, 0.07402815)
+            quatf physics:localRot0 = (-0.5, -0.5, -0.5, -0.5)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (-0.023204898, -0.19701757, 0.066)
+            quatf physics:localRot1 = (1, -1.2771905e-17, 2.1515223e-17, -2.7479038e-34)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_M9dmdrVCZd_NpXiyl" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 4"
+        )
+        {
+            rel physics:body0 = </robot/links/_M_4D1qXBykWbNNuy7>
+            point3f physics:localPos0 = (-0.023, -6.123234e-20, 0.0175)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -0, -0)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (0.2362951, 0.16248244, 0.03)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MbgoczxFr9iKJ_772" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 5"
+        )
+        {
+            rel physics:body0 = </robot/links/_MAhUE5nz_hWvp6Ujq>
+            point3f physics:localPos0 = (-0.023, -6.123234e-20, -0.0175)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -0, -0)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (0.2362951, -0.16251756, 0.03)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MFny8HhpPBgIwsj4A" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 6"
+        )
+        {
+            rel physics:body0 = </robot/links/_M1tNt2iqsBsWFMLEd>
+            point3f physics:localPos0 = (-0.023, -6.123234e-20, 0.0175)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -0, -0)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (-0.2837049, 0.16248244, 0.03)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MllfDEquC3FVqKUDW" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 7"
+        )
+        {
+            rel physics:body0 = </robot/links/_MlF96QrTokwzf6Pub>
+            point3f physics:localPos0 = (-0.023, -6.123234e-20, -0.0175)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -0, -0)
+            rel physics:body1 = </robot/links/_M5u4AH6Ks4FuDpbal>
+            point3f physics:localPos1 = (-0.2837049, -0.16251756, 0.03)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MPryVj7e1qUhhFWP6" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 8"
+        )
+        {
+            rel physics:body0 = </robot/links/_MTSbURTHWUZITeh2z>
+            point3f physics:localPos0 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            rel physics:body1 = </robot/links/_M2O2usIQ9FVxNUXs_>
+            point3f physics:localPos1 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_MqgZehx94fS8fXg8f" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 9"
+        )
+        {
+            rel physics:body0 = </robot/links/_MhyyJrRYGshEaPuij>
+            point3f physics:localPos0 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            rel physics:body1 = </robot/links/_MNPXy2GTI5vV7kcCV>
+            point3f physics:localPos1 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_M256v7rSJ_UZ1V4D0" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 10"
+        )
+        {
+            rel physics:body0 = </robot/links/_M_yr1bvFtg_pjYpnS>
+            point3f physics:localPos0 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            rel physics:body1 = </robot/links/_MvLd_UWB0dTp_NpvX>
+            point3f physics:localPos1 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsFixedJoint "_M5BDyfzq4Lnn0aw0l" (
+            prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+            displayName = "Fastened 11"
+        )
+        {
+            rel physics:body0 = </robot/links/_M7PZa84nGDjDCng2G>
+            point3f physics:localPos0 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            rel physics:body1 = </robot/links/_MReLyBTxjxGIebRTQ>
+            point3f physics:localPos1 = (-0.021, -0.04, 0.0155)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            bool physxArticulation:enabledSelfCollisions = 0
+        }
+
+        def PhysicsRevoluteJoint "_MP_8MwwycPxhwe1Pg" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_1_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MHD4Udm9qYK0yKHtN>
+            rel physics:body1 = </robot/links/_M7PZa84nGDjDCng2G>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (-0.021, -0.04, 0)
+            point3f physics:localPos1 = (-0.021, -0.04, 3.469447e-18)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MQZrxjbueY_4b6TKw" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_4_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_M_u9GJFKV2SEGdzdG>
+            rel physics:body1 = </robot/links/_M_yr1bvFtg_pjYpnS>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (-0.021, -0.04, 0)
+            point3f physics:localPos1 = (-0.021, -0.04, 3.469447e-18)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MYLzLknJ63nNg2CHV" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_2_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_M2tbERGPGDNV9oFon>
+            rel physics:body1 = </robot/links/_MhyyJrRYGshEaPuij>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (-0.021, -0.04, 0)
+            point3f physics:localPos1 = (-0.021, -0.04, 3.469447e-18)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MYbn_uZn3S3Uhtf_4" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_3_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MypA6s15LWs5zm5gW>
+            rel physics:body1 = </robot/links/_MTSbURTHWUZITeh2z>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (-0.021, -0.04, 0)
+            point3f physics:localPos1 = (-0.021, -0.04, 3.469447e-18)
+            quatf physics:localRot0 = (-0, -1, -0, -0)
+            quatf physics:localRot1 = (-0, -1, -0, -0)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MTYxjp49EGHotQZNS" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_1"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MReLyBTxjxGIebRTQ>
+            rel physics:body1 = </robot/links/_M1tNt2iqsBsWFMLEd>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (0, -0.0063, -1.7150654e-34)
+            point3f physics:localPos1 = (9.8256544e-21, -0.0063, 0)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -4.1055737e-17, 4.1055737e-17)
+            quatf physics:localRot1 = (3.020777e-18, 3.020777e-18, -0.70710677, -0.70710677)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_Ms9NfMq3g1BD8Z9dZ" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_2"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_M2O2usIQ9FVxNUXs_>
+            rel physics:body1 = </robot/links/_M_4D1qXBykWbNNuy7>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (1.2246468e-19, -0.0063, 0)
+            point3f physics:localPos1 = (9.8256544e-21, -0.0063, 0)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -4.1055737e-17, 4.1055737e-17)
+            quatf physics:localRot1 = (3.020777e-18, 3.020777e-18, -0.70710677, -0.70710677)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MpkWpfjk9R58vaPbV" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_3"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MNPXy2GTI5vV7kcCV>
+            rel physics:body1 = </robot/links/_MlF96QrTokwzf6Pub>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (1.2246468e-19, -0.0063, 0)
+            point3f physics:localPos1 = (9.8256544e-21, -0.0063, 0)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -4.1055737e-17, 4.1055737e-17)
+            quatf physics:localRot1 = (3.020777e-18, 3.020777e-18, -0.70710677, -0.70710677)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MNjZG2Bhyu7eW_bzB" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "castor_4"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MvLd_UWB0dTp_NpvX>
+            rel physics:body1 = </robot/links/_MAhUE5nz_hWvp6Ujq>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (0, -0.0063, -1.7150654e-34)
+            point3f physics:localPos1 = (1.6664414e-18, -0.0063, -1.2290301e-34)
+            quatf physics:localRot0 = (0.70710677, -0.70710677, -4.1055737e-17, 4.1055737e-17)
+            quatf physics:localRot1 = (3.020777e-18, 3.020777e-18, -0.70710677, -0.70710677)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MUPjAtrARVU_Av0Vv" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "left_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MgjvdqmpFICACmFUn>
+            rel physics:body1 = </robot/links/_MmOp3Y5kc7yIF0yn4>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (2.8349878e-16, 0.098745316, 0.03852815)
+            point3f physics:localPos1 = (1.1156647e-16, 0.098745316, 0.03852815)
+            quatf physics:localRot0 = (1, 0, -0, -0)
+            quatf physics:localRot1 = (1, 0, -0, 0)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+
+        def PhysicsRevoluteJoint "_MNv9gTwdJZ5yDAZEe" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+            displayName = "right_drive"
+        )
+        {
+            float drive:angular:physics:damping = 0
+            float drive:angular:physics:maxForce = 0
+            float drive:angular:physics:stiffness = 0
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </robot/links/_MYs0DxppazXeeCC0_>
+            rel physics:body1 = </robot/links/_MqIwHQ2PfeveNE_pw>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0
+            point3f physics:localPos0 = (1.4918622e-16, 0.098745316, 0.04002815)
+            point3f physics:localPos1 = (2.2313294e-16, 0.098745316, 0.03852815)
+            quatf physics:localRot0 = (1, 0, -0, -0)
+            quatf physics:localRot1 = (0.70710677, -0, -0, 0.70710677)
+            float physics:lowerLimit = -572958.25
+            float physics:upperLimit = 572958.25
+            float physxJoint:maxJointVelocity = 5729.5825
+        }
+    }
+
+    def Scope "links"
+    {
+        def Xform "_M_u9GJFKV2SEGdzdG" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Boss-Extrude4 <3>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (1, 0, -0, -0)
+            float3 physics:diagonalInertia = (0.000008581821, 0.000008581821, 0.000014132194)
+            float physics:mass = 0.043288402
+            point3f physics:centerOfMass = (-0.021001, -0.040001, -1e-6)
+            matrix4d xformOp:transform = ((1, 1.282927060844254e-49, 1.282927060844254e-49, 0), (1.282927060844254e-49, 1.645901843446476e-98, -1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.2999950911365451, -0.12509272649884223, -0.07340278595685962, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M_u9GJFKV2SEGdzdG_gltf" (
+                    references = [@./meshes/_M_u9GJFKV2SEGdzdG.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M_u9GJFKV2SEGdzdG_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M_u9GJFKV2SEGdzdG.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M_u9GJFKV2SEGdzdG_gltf" (
+                        references = [@./meshes/_M_u9GJFKV2SEGdzdG.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M_4D1qXBykWbNNuy7" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "STAGE_CNROJ50-U__Diameter Hole1 <4>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.70710677, 0.70710677, -0, -0)
+            float3 physics:diagonalInertia = (0.00000884266, 0.000011127335, 0.000019654817)
+            float physics:mass = 0.061981946
+            point3f physics:centerOfMass = (-1e-6, -0.0023148109, -1e-6)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (0.2579950911365451, 0.23490727350115775, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M_4D1qXBykWbNNuy7_gltf" (
+                    references = [@./meshes/_M_4D1qXBykWbNNuy7.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M_4D1qXBykWbNNuy7_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M_4D1qXBykWbNNuy7.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M_4D1qXBykWbNNuy7_gltf" (
+                        references = [@./meshes/_M_4D1qXBykWbNNuy7.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M_yr1bvFtg_pjYpnS" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Revolve2 <3>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.48790368, -0.51180696, 0.4879105, -0.51180756)
+            float3 physics:diagonalInertia = (4.8235634e-8, 9.743931e-7, 9.744157e-7)
+            float physics:mass = 0.00843643
+            point3f physics:centerOfMass = (-0.021024281, -0.040049966, 0.0013148831)
+            matrix4d xformOp:transform = ((-1, -1.282927060844254e-49, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, -1.5993892816193543e-65, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.25799509113654506, -0.12509272649884223, 0.0065972140431403425, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M_yr1bvFtg_pjYpnS_gltf" (
+                    references = [@./meshes/_M_yr1bvFtg_pjYpnS.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M_yr1bvFtg_pjYpnS_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M_yr1bvFtg_pjYpnS.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M_yr1bvFtg_pjYpnS_gltf" (
+                        references = [@./meshes/_M_yr1bvFtg_pjYpnS.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M1tNt2iqsBsWFMLEd" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "STAGE_CNROJ50-U__Diameter Hole1 <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.70710677, 0.70710677, -0, -0)
+            float3 physics:diagonalInertia = (0.00000884266, 0.000011127335, 0.000019654817)
+            float physics:mass = 0.061981946
+            point3f physics:centerOfMass = (-1e-6, -0.0023148109, -1e-6)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (-0.26200490886345484, 0.23490727350115775, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M1tNt2iqsBsWFMLEd_gltf" (
+                    references = [@./meshes/_M1tNt2iqsBsWFMLEd.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M1tNt2iqsBsWFMLEd_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M1tNt2iqsBsWFMLEd.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M1tNt2iqsBsWFMLEd_gltf" (
+                        references = [@./meshes/_M1tNt2iqsBsWFMLEd.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M2O2usIQ9FVxNUXs_" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Cut-Extrude1 <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.20087273, 0.20073761, -0.6780239, -0.67796624)
+            float3 physics:diagonalInertia = (0.00001424261, 0.000015692764, 0.00002232063)
+            float physics:mass = 0.057341024
+            point3f physics:centerOfMass = (-0.0065943226, -0.016144464, -0.000036074034)
+            matrix4d xformOp:transform = ((-1, 0, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, 0, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.2579950911365451, 0.23490727350115775, 0.006597214043140397, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M2O2usIQ9FVxNUXs__gltf" (
+                    references = [@./meshes/_M2O2usIQ9FVxNUXs_.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M2O2usIQ9FVxNUXs__gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M2O2usIQ9FVxNUXs_.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M2O2usIQ9FVxNUXs__gltf" (
+                        references = [@./meshes/_M2O2usIQ9FVxNUXs_.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M2tbERGPGDNV9oFon" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Boss-Extrude4 <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (1, 0, -0, -0)
+            float3 physics:diagonalInertia = (0.000008581821, 0.000008581821, 0.000014132194)
+            float physics:mass = 0.043288402
+            point3f physics:centerOfMass = (-0.021001, -0.040001, -1e-6)
+            matrix4d xformOp:transform = ((1, 1.282927060844254e-49, 1.282927060844254e-49, 0), (1.282927060844254e-49, 1.645901843446476e-98, -1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.2200049088634548, -0.12509272649884223, -0.07340278595685956, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M2tbERGPGDNV9oFon_gltf" (
+                    references = [@./meshes/_M2tbERGPGDNV9oFon.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M2tbERGPGDNV9oFon_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M2tbERGPGDNV9oFon.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M2tbERGPGDNV9oFon_gltf" (
+                        references = [@./meshes/_M2tbERGPGDNV9oFon.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M5u4AH6Ks4FuDpbal" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "Composite part 1 <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.1990561, -0.005898202, -0.0010627368, -0.9799698)
+            float3 physics:diagonalInertia = (1.3162574, 1.367036, 2.354166)
+            float physics:mass = 35.04834
+            point3f physics:centerOfMass = (-0.008688901, 0.0037132201, 0.07221305)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-0.001300009993902257, 0.05492483891268951, -0.0234027859568596, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M5u4AH6Ks4FuDpbal_gltf" (
+                    references = [@./meshes/_M5u4AH6Ks4FuDpbal.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M5u4AH6Ks4FuDpbal_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M5u4AH6Ks4FuDpbal.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M5u4AH6Ks4FuDpbal_gltf" (
+                        references = [@./meshes/_M5u4AH6Ks4FuDpbal.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_M7PZa84nGDjDCng2G" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Revolve2 <4>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.48790368, -0.51180696, 0.4879105, -0.51180756)
+            float3 physics:diagonalInertia = (4.8235634e-8, 9.743931e-7, 9.744157e-7)
+            float physics:mass = 0.00843643
+            point3f physics:centerOfMass = (-0.021024281, -0.040049966, 0.0013148831)
+            matrix4d xformOp:transform = ((-1, -1.282927060844254e-49, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, -1.5993892816193543e-65, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.26200490886345496, 0.23490727350115775, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__M7PZa84nGDjDCng2G_gltf" (
+                    references = [@./meshes/_M7PZa84nGDjDCng2G.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__M7PZa84nGDjDCng2G_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_M7PZa84nGDjDCng2G.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__M7PZa84nGDjDCng2G_gltf" (
+                        references = [@./meshes/_M7PZa84nGDjDCng2G.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MAhUE5nz_hWvp6Ujq" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "STAGE_CNROJ50-U__Diameter Hole1 <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.70710677, 0.70710677, -0, -0)
+            float3 physics:diagonalInertia = (0.00000884266, 0.000011127335, 0.000019654817)
+            float physics:mass = 0.061981946
+            point3f physics:centerOfMass = (-1e-6, -0.0023148109, -1e-6)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (0.2579950911365451, -0.12509272649884223, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MAhUE5nz_hWvp6Ujq_gltf" (
+                    references = [@./meshes/_MAhUE5nz_hWvp6Ujq.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MAhUE5nz_hWvp6Ujq_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MAhUE5nz_hWvp6Ujq.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MAhUE5nz_hWvp6Ujq_gltf" (
+                        references = [@./meshes/_MAhUE5nz_hWvp6Ujq.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MHD4Udm9qYK0yKHtN" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Boss-Extrude4 <4>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (1, 0, -0, -0)
+            float3 physics:diagonalInertia = (0.000008581821, 0.000008581821, 0.000014132194)
+            float physics:mass = 0.043288402
+            point3f physics:centerOfMass = (-0.021001, -0.040001, -1e-6)
+            matrix4d xformOp:transform = ((1, 1.282927060844254e-49, 1.282927060844254e-49, 0), (1.282927060844254e-49, 1.645901843446476e-98, -1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.22000490886345492, 0.2349072735011577, -0.07340278595685956, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MHD4Udm9qYK0yKHtN_gltf" (
+                    references = [@./meshes/_MHD4Udm9qYK0yKHtN.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MHD4Udm9qYK0yKHtN_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MHD4Udm9qYK0yKHtN.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MHD4Udm9qYK0yKHtN_gltf" (
+                        references = [@./meshes/_MHD4Udm9qYK0yKHtN.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MNPXy2GTI5vV7kcCV" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Cut-Extrude1 <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.20087273, 0.20073761, -0.6780239, -0.67796624)
+            float3 physics:diagonalInertia = (0.00001424261, 0.000015692764, 0.00002232063)
+            float physics:mass = 0.057341024
+            point3f physics:centerOfMass = (-0.0065943226, -0.016144464, -0.000036074034)
+            matrix4d xformOp:transform = ((-1, 0, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, 0, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.26200490886345484, -0.12509272649884223, 0.006597214043140399, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MNPXy2GTI5vV7kcCV_gltf" (
+                    references = [@./meshes/_MNPXy2GTI5vV7kcCV.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MNPXy2GTI5vV7kcCV_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MNPXy2GTI5vV7kcCV.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MNPXy2GTI5vV7kcCV_gltf" (
+                        references = [@./meshes/_MNPXy2GTI5vV7kcCV.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MReLyBTxjxGIebRTQ" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Cut-Extrude1 <4>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.20087273, 0.20073761, -0.6780239, -0.67796624)
+            float3 physics:diagonalInertia = (0.00001424261, 0.000015692764, 0.00002232063)
+            float physics:mass = 0.057341024
+            point3f physics:centerOfMass = (-0.0065943226, -0.016144464, -0.000036074034)
+            matrix4d xformOp:transform = ((-1, 0, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, 0, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.26200490886345484, 0.23490727350115775, 0.006597214043140401, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MReLyBTxjxGIebRTQ_gltf" (
+                    references = [@./meshes/_MReLyBTxjxGIebRTQ.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MReLyBTxjxGIebRTQ_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MReLyBTxjxGIebRTQ.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MReLyBTxjxGIebRTQ_gltf" (
+                        references = [@./meshes/_MReLyBTxjxGIebRTQ.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MTSbURTHWUZITeh2z" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Revolve2 <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.48790368, -0.51180696, 0.4879105, -0.51180756)
+            float3 physics:diagonalInertia = (4.8235634e-8, 9.743931e-7, 9.744157e-7)
+            float physics:mass = 0.00843643
+            point3f physics:centerOfMass = (-0.021024281, -0.040049966, 0.0013148831)
+            matrix4d xformOp:transform = ((-1, -1.282927060844254e-49, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, -1.5993892816193543e-65, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.25799509113654506, 0.2349072735011577, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MTSbURTHWUZITeh2z_gltf" (
+                    references = [@./meshes/_MTSbURTHWUZITeh2z.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MTSbURTHWUZITeh2z_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MTSbURTHWUZITeh2z.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MTSbURTHWUZITeh2z_gltf" (
+                        references = [@./meshes/_MTSbURTHWUZITeh2z.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MYs0DxppazXeeCC0_" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "wheel <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.014034343, 0.000029957375, 0.0000034768677, -0.99990153)
+            float3 physics:diagonalInertia = (0.0034897001, 0.0034916664, 0.006436665)
+            float physics:mass = 1.9999593
+            point3f physics:centerOfMass = (0.000008755864, 0.098742045, 0.019776177)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (-0.0020049088634553312, 0.3274354256556991, -0.095148102949209, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MYs0DxppazXeeCC0__gltf" (
+                    references = [@./meshes/_MYs0DxppazXeeCC0_.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MYs0DxppazXeeCC0__gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MYs0DxppazXeeCC0_.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MYs0DxppazXeeCC0__gltf" (
+                        references = [@./meshes/_MYs0DxppazXeeCC0_.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MgjvdqmpFICACmFUn" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "wheel <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.000030039406, -0.014034371, -0.99990153, 0.0000034944571)
+            float3 physics:diagonalInertia = (0.00348602, 0.0034879833, 0.006428554)
+            float physics:mass = 1.9999591
+            point3f physics:centerOfMass = (-0.000011316846, 0.09873799, 0.019752607)
+            matrix4d xformOp:transform = ((4.30304443701866e-17, 2.55438101921529e-17, 1, 0), (1, -1.099161503476037e-33, -4.30304443701866e-17, 0), (4.1053665947016125e-48, 1, -2.55438101921529e-17, 0), (-0.10075022585580269, -0.21612087865338198, 0.00359721404314073, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MgjvdqmpFICACmFUn_gltf" (
+                    references = [@./meshes/_MgjvdqmpFICACmFUn.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MgjvdqmpFICACmFUn_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MgjvdqmpFICACmFUn.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MgjvdqmpFICACmFUn_gltf" (
+                        references = [@./meshes/_MgjvdqmpFICACmFUn.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MhyyJrRYGshEaPuij" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Revolve2 <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.48790368, -0.51180696, 0.4879105, -0.51180756)
+            float3 physics:diagonalInertia = (4.8235634e-8, 9.743931e-7, 9.744157e-7)
+            float physics:mass = 0.00843643
+            point3f physics:centerOfMass = (-0.021024281, -0.040049966, 0.0013148831)
+            matrix4d xformOp:transform = ((-1, -1.282927060844254e-49, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, -1.5993892816193543e-65, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (-0.26200490886345484, -0.12509272649884223, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MhyyJrRYGshEaPuij_gltf" (
+                    references = [@./meshes/_MhyyJrRYGshEaPuij.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MhyyJrRYGshEaPuij_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MhyyJrRYGshEaPuij.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MhyyJrRYGshEaPuij_gltf" (
+                        references = [@./meshes/_MhyyJrRYGshEaPuij.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MlF96QrTokwzf6Pub" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "STAGE_CNROJ50-U__Diameter Hole1 <3>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.70710677, 0.70710677, -0, -0)
+            float3 physics:diagonalInertia = (0.00000884266, 0.000011127335, 0.000019654817)
+            float physics:mass = 0.061981946
+            point3f physics:centerOfMass = (-1e-6, -0.0023148109, -1e-6)
+            matrix4d xformOp:transform = ((1, 0, 0, 0), (0, 0, 1, 0), (0, -1, 0, 0), (-0.26200490886345484, -0.12509272649884223, 0.006597214043140398, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MlF96QrTokwzf6Pub_gltf" (
+                    references = [@./meshes/_MlF96QrTokwzf6Pub.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MlF96QrTokwzf6Pub_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MlF96QrTokwzf6Pub.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MlF96QrTokwzf6Pub_gltf" (
+                        references = [@./meshes/_MlF96QrTokwzf6Pub.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MmOp3Y5kc7yIF0yn4" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "motor <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (-0.07616289, -0.74704856, -0.14538312, 0.64419055)
+            float3 physics:diagonalInertia = (0.004190926, 0.009586711, 0.0098877195)
+            float physics:mass = 3.9995894
+            point3f physics:centerOfMass = (0.0040878635, 0.09341078, 0.11038637)
+            matrix4d xformOp:transform = ((4.30304443701866e-17, 2.55438101921529e-17, 1, 0), (1, -1.0991615034760396e-33, -4.30304443701866e-17, 0), (1.1973985901213036e-48, 1, -2.55438101921529e-17, 0), (-0.10075022585580258, -0.21612087865338198, 0.003597214043140902, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MmOp3Y5kc7yIF0yn4_gltf" (
+                    references = [@./meshes/_MmOp3Y5kc7yIF0yn4.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MmOp3Y5kc7yIF0yn4_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MmOp3Y5kc7yIF0yn4.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MmOp3Y5kc7yIF0yn4_gltf" (
+                        references = [@./meshes/_MmOp3Y5kc7yIF0yn4.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MmWGDKGS_dp3Ip8JM" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "Battery 48V <1>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0, -0.70710677, -0.70710677, -0)
+            float3 physics:diagonalInertia = (0.073963344, 0.10974196, 0.13255662)
+            float physics:mass = 12.080673
+            point3f physics:centerOfMass = (-1e-6, -1e-6, 0.079999)
+            matrix4d xformOp:transform = ((4.7854440716601584e-17, 0, -1, 0), (1, 0, 4.7854440716601584e-17, 0), (0, -1, 0, 0), (-0.0013000099939023402, 0.1349248389126897, 0.08959721404314043, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MmWGDKGS_dp3Ip8JM_gltf" (
+                    references = [@./meshes/_MmWGDKGS_dp3Ip8JM.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MmWGDKGS_dp3Ip8JM_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MmWGDKGS_dp3Ip8JM.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MmWGDKGS_dp3Ip8JM_gltf" (
+                        references = [@./meshes/_MmWGDKGS_dp3Ip8JM.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MqIwHQ2PfeveNE_pw" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "motor <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.7339851, 0.15343805, -0.6591548, 0.056899823)
+            float3 physics:diagonalInertia = (0.0042090146, 0.009669167, 0.009918964)
+            float physics:mass = 3.9995956
+            point3f physics:centerOfMass = (-0.0029727763, 0.09345049, 0.11086964)
+            matrix4d xformOp:transform = ((0, 0, -1, 0), (1, 0, 0, 0), (0, -1, 0, 0), (-0.10075022585580393, 0.325935425655699, 0.0035972140431399027, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MqIwHQ2PfeveNE_pw_gltf" (
+                    references = [@./meshes/_MqIwHQ2PfeveNE_pw.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MqIwHQ2PfeveNE_pw_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MqIwHQ2PfeveNE_pw.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MqIwHQ2PfeveNE_pw_gltf" (
+                        references = [@./meshes/_MqIwHQ2PfeveNE_pw.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MvLd_UWB0dTp_NpvX" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Cut-Extrude1 <3>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (0.20087273, 0.20073761, -0.6780239, -0.67796624)
+            float3 physics:diagonalInertia = (0.00001424261, 0.000015692764, 0.00002232063)
+            float physics:mass = 0.057341024
+            point3f physics:centerOfMass = (-0.0065943226, -0.016144464, -0.000036074034)
+            matrix4d xformOp:transform = ((-1, 0, -1.2466720287019642e-16, 0), (-1.2466720287019642e-16, 0, 1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.2579950911365451, -0.12509272649884223, 0.006597214043140401, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MvLd_UWB0dTp_NpvX_gltf" (
+                    references = [@./meshes/_MvLd_UWB0dTp_NpvX.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MvLd_UWB0dTp_NpvX_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MvLd_UWB0dTp_NpvX.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MvLd_UWB0dTp_NpvX_gltf" (
+                        references = [@./meshes/_MvLd_UWB0dTp_NpvX.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+
+        def Xform "_MypA6s15LWs5zm5gW" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+            displayName = "BODY_CNROJ50-U__Boss-Extrude4 <2>"
+        )
+        {
+            string isaac:nameOverride
+            quatf physics:principalAxes = (1, 0, -0, -0)
+            float3 physics:diagonalInertia = (0.000008581821, 0.000008581821, 0.000014132194)
+            float physics:mass = 0.043288402
+            point3f physics:centerOfMass = (-0.021001, -0.040001, -1e-6)
+            matrix4d xformOp:transform = ((1, 1.282927060844254e-49, 1.282927060844254e-49, 0), (1.282927060844254e-49, 1.645901843446476e-98, -1, 0), (-1.282927060844254e-49, 1, 0, 0), (0.2999950911365451, 0.2349072735011577, -0.07340278595685956, 1))
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def Xform "visuals" (
+            )
+            {
+                def Xform "___meshes__MypA6s15LWs5zm5gW_gltf" (
+                    references = [@./meshes/_MypA6s15LWs5zm5gW.gltf@]
+                )
+                {
+                    float3 xformOp:rotateXYZ = (0, 0, 0)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                }
+            }
+
+            def Xform "collisions"
+            {
+                def Xform "___meshes__MypA6s15LWs5zm5gW_gltf" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxSDFMeshCollisionAPI"]
+                    displayName = "collider: ./meshes/_MypA6s15LWs5zm5gW.gltf"
+                )
+                {
+                    uniform token physics:approximation = "sdf"
+
+                    def Xform "___meshes__MypA6s15LWs5zm5gW_gltf" (
+                        references = [@./meshes/_MypA6s15LWs5zm5gW.gltf@]
+                    )
+                    {
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        double3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+    }
+}
+
+def Scope "visuals"
+{
+    token visibility = "invisible"
+}
+
+def Scope "colliders"
+{
+    token visibility = "invisible"
+
+    def PhysicsCollisionGroup "robotCollisionGroup"
+    {
+        prepend rel collection:colliders:includes = [</robot>]
+    }
+
+    def PhysicsCollisionGroup "collidersCollisionGroup"
+    {
+        prepend rel collection:colliders:includes = [</colliders>]
+        prepend rel physics:filteredGroups = [</colliders/robotCollisionGroup>]
+    }
+}
+
+def Scope "meshes"
+{
+    token visibility = "invisible"
+}
