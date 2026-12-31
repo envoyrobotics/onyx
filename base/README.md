@@ -28,7 +28,6 @@ The export holds the shape and joints. You choose the motor and contact settings
 | **Articulation root** | Marked on 11 fixed joints | Keep one, on the robot or its chassis |
 | **Wheel colliders** | Detailed mesh | Use cylinders for smoother driving |
 | **Total weight** | 59.8 kg | The spec sheet says 45 kg. Set the weight you want to simulate |
-| **Drive wheel size** | 150 mm across | The spec sheet says 165 mm. Use 150 mm when you work out speeds for this model |
 
 Our guide [From CAD to simulation](https://github.com/envoyrobotics/cad-to-simulation) explains each setting.
 
