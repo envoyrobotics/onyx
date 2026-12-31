@@ -22,7 +22,7 @@ An indoor robot base that drives itself. These are the specifications of the rea
 |---|---|
 | **Size** | 655 × 555 × 265 mm, with 35 mm ground clearance |
 | **Weight** | 45 kg with battery |
-| **Payload** | 80 kg on top |
+| **Payload** | 50 kg on top |
 | **Top speed** | 0.8 m/s, and it turns on the spot |
 | **Positioning** | ±5 mm (measured) |
 | **Runtime** | 8 hours per charge (measured with no payload) |
