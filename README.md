@@ -37,7 +37,7 @@ An indoor robot base that drives itself. These are the specifications of the rea
 | Repository | What it is |
 |---|---|
 | [cad-to-simulation](https://github.com/envoyrobotics/cad-to-simulation) | Guide: rig a robot in Onshape and drive it in NVIDIA Isaac Sim |
-| [fleet-manager](https://github.com/envoyrobotics/fleet-manager) | Web app for running mobile robots. In preparation |
+| Fleet manager | Web app for running mobile robots. **Coming soon** |
 
 ## Safety
 
