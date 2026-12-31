@@ -1,13 +1,14 @@
-# Simulation files
+# Simulation
 
-**Status: in preparation.** The files below aren't here yet.
+**Status: in preparation.** The robot files aren't here yet.
 
-| Planned | Use it for |
+This folder will hold our mobile base as an OpenUSD robot for NVIDIA Isaac Sim, exported from Onshape with PTC's SimReady Publisher.
+
+| Planned | What it is |
 |---|---|
-| **CAD** (STEP) | Seeing the shape and designing your own top |
-| **URDF** and meshes | ROS 2, RViz and Gazebo |
-| **USD** | NVIDIA Isaac Sim |
-| **Gazebo launch file** and a sample world | Driving the base without a real robot |
-| **Spec sheet** and dimension drawing (PDF) | Checking sizes and limits |
+| `envoy_base/robot.usda` | The robot: bodies, joints and drives |
+| `envoy_base/meshes/` | The shapes, as glTF files |
 
-Each release will list the versions it was tested with, and say which values are measured and which are estimates.
+Each release will list the Isaac Sim version it was tested with, and say which values are measured and which are estimates.
+
+**Want to rig your own robot now?** Read [From CAD to simulation](../docs/cad-to-simulation/README.md).

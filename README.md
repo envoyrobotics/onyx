@@ -10,8 +10,11 @@ We build robots, robotics labs and coursework for people who learn by building. 
 
 | Folder | What it is | Status |
 |---|---|---|
-| [`simulation/`](simulation/) | CAD, URDF and USD of our autonomous mobile base, for Gazebo and Isaac Sim | In preparation |
+| [`docs/cad-to-simulation/`](docs/cad-to-simulation/) | Guide: rig a robot in Onshape and drive it in NVIDIA Isaac Sim | **Ready** |
+| [`simulation/`](simulation/) | Our mobile base as an OpenUSD robot for Isaac Sim | In preparation |
 | [`fleet-manager/`](fleet-manager/) | Web app for sending robots on trips and watching what they do | In preparation |
+
+**New here?** Start with [From CAD to simulation](docs/cad-to-simulation/README.md), or [download the PDF](docs/cad-to-simulation/CAD-to-simulation-guide.pdf).
 
 Watch this repository (**Watch → Custom → Releases**) to hear when files are added.
 
